@@ -1,39 +1,63 @@
-👋 𝐇𝐞𝐲, 𝐈'𝐦 Bharath – 𝐃𝐞𝐯𝐎𝐩𝐬 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 🚀
+# 👋 Hi, I'm Bharath – DevOps Engineer 🚀  
 
-I'm a DevOps Engineer with a passion for cloud computing, automation, CI/CD, and infrastructure as code. I thrive on building scalable, efficient, and secure systems that power modern applications.
+💡 Passionate about **Cloud, Automation, CI/CD, and IaC**  
+⚡ I build **scalable, efficient, and secure systems** that power modern applications  
 
-🌎 Always learning and optimizing!
+🌎 Always learning | 🔧 Always optimizing | 🚀 Always shipping  
 
-🔧 𝐓𝐞𝐜𝐡 𝐒𝐭𝐚𝐜𝐤 & 𝐓𝐨𝐨𝐥𝐬
+---
 
-💻 Cloud & Platforms: AWS
+## 🛠️ Tech Stack & Tools  
 
-🔄 CI/CD: Jenkins | GitHub Actions | ArgoCD
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)  
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)  
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)  
+![ArgoCD](https://img.shields.io/badge/ArgoCD-FB6A05?style=for-the-badge&logo=argo&logoColor=white)  
+![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)  
+![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazon-aws&logoColor=white)  
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)  
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)  
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)  
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)  
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
 
-📜 Infrastructure as Code: Terraform | CloudFormation | Ansible
+---
 
-📦 Containerization & Orchestration: Docker | Kubernetes | Helm
+## 🚀 What I Do  
 
-📊 Monitoring & Logging: Prometheus | Grafana
+- 🏗 **Cloud Architecture & Deployment** – Scalable & fault-tolerant solutions  
+- 🔄 **CI/CD Pipeline Automation** – Streamlined builds & deployments  
+- 📜 **Infrastructure as Code (IaC)** – Terraform · Ansible · CloudFormation  
+- 📊 **Monitoring & Security** – Prometheus · Grafana · IAM  
 
-🛡 Security & Compliance: IAM | Security Best Practices
+---
 
-📝 Scripting & Automation: Bash | Python
+## 📌 Currently Exploring  
+- ⚓ GitOps with **ArgoCD**  
+- ☸️ Advanced **Kubernetes** patterns  
+- 💰 Cloud **cost optimization** strategies  
 
-🚀 𝐖𝐡𝐚𝐭 𝐈 𝐃𝐨
+---
 
-🔹 Cloud Architecture & Deployment – Designing scalable and fault-tolerant cloud solutions
+## 📊 GitHub Stats  
 
-🔹 CI/CD Pipeline Automation – Building and optimizing automated delivery pipelines
+![Bharath's GitHub stats](https://github-readme-stats.vercel.app/api?username=bharath0201&show_icons=true&theme=tokyonight)  
 
-🔹 Infrastructure as Code (IaC) – Managing cloud resources efficiently with Terraform & Ansible
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=bharath0201&layout=compact&theme=tokyonight)  
 
-🔹 Monitoring & Security – Ensuring uptime, performance, and security of critical systems
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=bharath0201&theme=tokyonight)  
 
-📌 𝐂𝐮𝐫𝐫𝐞𝐧𝐭𝐥𝐲 𝐄𝐱𝐩𝐥𝐨𝐫𝐢𝐧𝐠
+---
 
-📬 𝐋𝐞𝐭'𝐬 𝐂𝐨𝐧𝐧𝐞𝐜𝐭!
+## 📬 Let's Connect!  
 
-💼 www.linkedin.com/in/bharath0201
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath0201)  
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bharath0201)  
 
-About Config files for my GitHub profile.
+---
+
+⭐️ *Always open to collaboration, learning, and building awesome DevOps solutions!*  
+
